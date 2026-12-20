@@ -1,0 +1,189 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:Arial,sans-serif;
+    background-color:#f4f4f9;
+    color:#333;
+    transition:background 0.3s,color 0.3s;
+}
+
+body.dark{
+background-color:#1a1a1a;
+color:white;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    background-color:#333;
+    color:white;
+    padding:15px 30px;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:color 0.3s
+}
+
+.nav-links a:hover{
+    color:#3498db;
+}
+
+.hero{
+    height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+
+.hero-btn{
+    padding:12px 25px;
+    background-color:white;
+    color:#333;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:transform 0.3s;
+}
+
+.hero-btn:hover{
+    transform:scale(1.05);
+}
+
+
+.projects{
+    padding:60px 30px;
+    text-align:center;
+}
+
+.projects h2{
+    margin-bottom:40px;
+    font-size:32px;
+}
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    max-width:1000px;
+    margin:0 auto;
+}
+
+.project-card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+    transition:transform 0.3s;
+}
+
+body.dark .project-card{
+    background:#2a2a2a;
+    color:white;
+}
+
+.project-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact{
+    padding:60px 30px;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:30px;
+}
+
+#contact-form{
+    max-width:400px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+#contact-form input,
+#contact-form textarea{
+    padding:12px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    font-family:inherit;
+}
+
+#contact-form button{
+    padding:12px;
+    background-color:#3498db;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:background 0.3s;
+}
+
+#contact-form button:hover{
+    background-color:#2980b9;
+}
+
+#form-result{
+    margin-top:15px;
+    color:#2ecc71;
+    font-weight:bold;
+}
+
+footer{
+    background-color:#333;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .project-grid{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .hero-content h1{
+        font-size:32px;
+    }
+}
+
